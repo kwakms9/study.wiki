@@ -12,6 +12,6 @@
 ### 용어 목록
 * 용어1
 * 용어2
- *용어2-1
+ * 용어2-1
 # 문서 링크
 [Test] (https://github.com/kwakms9/study)
